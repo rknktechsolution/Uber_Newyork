@@ -1,0 +1,9 @@
+Uber New York City - KPI
+
+1.Which month have maximum pickups in New York City.
+2.Find out hourly rush in New York City on all days.
+3.which base number has most number of Active vehiclee?
+4.Collect entire data & make it ready for the data analysis
+5.At what location of New York CIty we are getting rush?
+6.Examine rush on Hour and Weekday ([Perform pair wise Analysis])
+7.How to Automate the Analysis 
